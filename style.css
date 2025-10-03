@@ -1,0 +1,249 @@
+body{
+    font-family:'Georgia';
+    background-color: antiquewhite;
+    color: blue;
+    line-height: 1.6;
+    margin: 10;
+    padding: 25px;
+    text-align: center;
+}
+h2::first-letter{
+font-size: 150%;
+color: red;
+}
+
+h1::first-letter{
+    font-size: 150%;
+    color: red;
+    }
+
+.dark-mode{
+    background-color: black;
+    color: #fff;
+}
+h1, h2{
+    font-weight: 700;
+}
+p{
+    font-weight: 400;
+}
+a:hover{
+    color: rgb(160, 95, 104);
+}
+a{
+    color: aqua;
+    text-decoration:underline;
+}
+button{
+    border: 0px;
+    border-radius: 20px;
+    color: azure;
+    background-color: rgb(99, 25, 25);
+}
+
+button:hover{
+    border: 0px;
+    border-radius: 10px;
+    background-color: blue;
+    color: azure;
+    transform: scale(1.1);
+}
+header{
+    background: linear-gradient(rgb(43, 255, 0), rgb(0, 34, 128));
+    color:white;
+    padding: 0px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    box-shadow: 5px 10px rgb(162, 243, 146);
+    object-fit: cover;
+   transform: scale(1.1); 
+}
+div marquee img{
+    box-shadow: none;
+    background-color:transparent;
+}
+
+form{
+    
+    margin: 20px;
+    align-items:center;
+    padding:0;
+    background:lightgray;
+    margin-bottom: 20px;
+    box-shadow: 5px 10px rgb(162, 243, 146);
+    border: 10px;
+    border-radius: 5px;
+}
+li:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+li{
+    text-align:center;
+
+}
+
+from text{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-weight: 300;
+}
+form button{
+    background-color: blueviolet;
+    border-radius: 5px;
+}
+footer{
+    background-color: aqua;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+background-color: aquamarine;
+background-image: linear-gradient(90deg,#74ebd5 0%, #9face5 100%);
+}
+.box{
+    width: 300px;
+    height: 455px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    padding-top: 80px;
+    margin: 20px;
+    text-align: center;
+    box-shadow: 0 3px 5px rgba(0,0,0, 0.3);
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+    }
+    .box h3{
+        font-size: 30px;
+        padding: 20px 0;
+        color: #444;
+    }
+.box p{
+    font-size: 15px;
+    color: #777;
+}
+.box button{
+    width: 140px;
+    height: 40px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    border-radius: 50px;
+    margin-top: 40px;
+
+}
+.box button:hover{
+    letter-spacing: 2px;
+    opacity: 8;
+}
+.box::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.frm{
+    height: 50%;
+    width: 70%;
+    align-items: center;
+    float:left;
+}
+
+.box::after{
+    width: 100%;
+    height: 100%;
+    background-color: #fbba;
+    background-image: linear-gradient(45deg, #fbdfda 0%,#ff5fff 100%);
+    content: '';
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: -2;
+    clip-path: circle(20% at 90% 10%);
+    transition: .2s;
+
+}
+.box .count{
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    font-size: 50px;
+    font-weight: bolder;
+    color: #fff;
+
+}
+.box:nth-child(2)::after{
+    background-color: #0093e0;
+    background-image: linear-gradient(160deg, #0093e9 0%, #80d 100%);
+}
+.box:nth-child(3)::after{
+    background-color: #0093e0;
+    background-image: linear-gradient(160deg, #00ae00 0%, #edf 100%);
+}
+.box:hover::after{
+    clip-path: circle(100%);
+}
+.box:hover h3{
+    color: #fff;
+}
+.box:hover p{
+    color: #fff;
+}
+.box:hover button{
+    color: #333;
+    background-color: #fff;
+}
+.box:hover::before{
+    background-color: rgba(0,0,0, 0.1);
+}
+.wrapper{
+    font-size: 50px;
+    display: inline-block;
+    columns: #fff;
+}
+.letter{
+    display: inline-block;
+    animation: animate 1s infinite alternate;
+}
+.letter:nth-child(1){
+    animation-delay:0.1s ;
+}
+.letter:nth-child(2){
+    animation-delay:0.3s ;
+}
+.letter:nth-child(3){
+    animation-delay:0.4s ;
+}
+.letter:nth-child(4){
+    animation-delay:0.5s ;
+}
+@keyframes animate {
+    0%, 100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-50px);
+    }
+}
+
+
+
+
+
+

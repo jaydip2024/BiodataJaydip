@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang-"en" >
+    <head>
+        <meta charset="UTF-8" >
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jaydip's profile</title>
+        
+        <link href="https://forms.googleapis.com/css2?family=Poppins&displ=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="biodata.js"></script>
+        <style>
+            img{border-radius: 80%;}
+            header{text-align: center;}
+            section{text-align: center;}
+            table{text-align: center;}
+           
+        </style>
+    </head>
+    <body>
+        <div">
+        <p id="demo"></p> 
+    <article>
+        <centre>
+        <header>
+            <script>
+                function myFuncion(){
+                    
+                    var element=document.body;
+                    element.classList.toggle("dark-mode");
+                    
+                }
+            
+               function typeWrite(){
+                var i=0;
+                var txt='My name is JAYDIP MUKHERJEE an Web Developer. I have no experience within the industry. My specialty is in asp.netC#and MVC ,  and creating attractive Responsive Websites using CSS, HTML, jQuery, Bootstrap and javaScript. I have work experience in accounting.';
+            var speed=50;
+            if(i<txt.length){
+                    document.getElementById("demo").innerHTML+=txt.charAt(i);
+                    i++;
+                    setTimeout(typeWrite, speed);
+               }
+            }
+            
+            </script>
+            
+            <button onclick="myFuncion()">Mode change</button>
+            <button onclick="typeWrite()">Know about me</button>
+            <hr>
+            <h1>
+                Welcome to the World of JAYDIP
+            </h1>
+            <h2>
+                Welcome to my World
+            </h2>
+            
+                <div class="wrapper">
+                    <span class="letter">Developer..</span> 
+                    <span class="letter">Teacher..</span>
+                    <span class="letter"> Freelancer..</span>
+            </div>
+        </header>
+        <section>
+            <h2>Contact Info</h2>
+            <p>Let's connect</p>
+            <img src="img8.jpg" alt="logo" width=219 height=121/><br><br>
+            <link>
+            <a href="https://www.linkedin.com/"><button>linkedin</button></a>|
+            <a href="jaydip_m@yahoo.com"><button>Email</button></a>|<a href="https://github.com/jaydip2024/"><button>GitHub</button></a></p><hr>
+        </section>
+        <section>
+            <h2>My Skills</h2>
+            <div>
+                <marquee scrolldelay="0" onmouseover="this.stop();" onmouseout="this.start(); ">
+                    <img src="html.png" height="20px" width="20px">
+                    <img src="css.png" height="20px" width="20px">
+                    <img src="javaScript.png" height="20px" width="20px">
+                    <img src="nodejs.png" height="20px" width="20px">
+                    <img src="visualStudio.png" height="20px" width="20px">
+                </marquee>
+            </div>
+                <tr>
+                    <td>
+                        <ul></ul>
+                        <li>Web developer</li>
+                        <li>ASP.NET C# Developer</li>
+                    </td>
+                </tr>
+            
+            
+            <hr>
+        </section>
+        </centre>
+        <div class="frm">
+            <div class="left">
+            <h2>Contact Us.</h2>
+            <form>
+                <label for="Name">Name:</label><br><br>
+                <input type="name" id="name" name="Name"><br><br>
+                <label for="Email">Email:</label><br><br>
+                <input type="email" id="email" name="Email"><br><br>
+                <label for="message">Message::</label><br><br>
+                <textarea id="message" name="message"></textarea><br><br>
+                <button type="Submit">Send Message</button><br><br>
+                
+            </form>
+        </div>
+        <div class="right">
+            <h1>hi this is Jaydip</h1>
+        </div>
+        </div>
+       
+        
+       <section>
+        <h1>My progress bar</h1>
+        <h2>html</h2>
+        <progress value="80" max="100">80%</progress>
+        <h2>css</h2>
+        <progress  value="60" max="100">80%</progress>
+        <h2>javaScript</h2>
+        <progress  value="50" max="100">80%</progress>
+        <hr> 
+       </section>
+       
+            <h2>Project Overview</h2><hr><br><br>
+            <div class="container">
+                <div class="box">
+                    <h3>Angular Todo</h3>
+                    <p>HTML5, CSS</p>
+               <a href="project.html"><button>Details</button></a>
+               <span class="count">1</span>
+                </div>
+                <div class="box">
+                    <h3>Todo List</h3>
+                    <p>HTML, Css, asp.netC# MVC</p>
+               <a href="Project1.html"><button>Details</button></a>
+               <span class="count">2</span>
+                </div>
+                <div class="box">
+                    <h3>Stored Procedure</h3>
+                    <p>HTML, CSS, asp.net C# web Form</p>
+               <a href="Project3.html"><button>Details</button></a>
+               <span class="count">3</span>
+                </div>
+               </div> 
+            <hr>
+        </section>
+        <section>
+            <footer>
+                
+                <p>&copy;2025 jaydip</p>
+            </footer>
+        </section>
+    </centre>
+    </article>
+        </div>
+    </body>
+</html>
+
+
+
